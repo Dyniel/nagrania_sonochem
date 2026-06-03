@@ -1,0 +1,139 @@
+{
+  "mode": "auto_circle_full_tube",
+  "center_x": 878,
+  "center_y": 479,
+  "radius": 138,
+  "x": 685,
+  "y": 314,
+  "w": 386,
+  "h": 330,
+  "description": "ROI covers full detected tube outlet thickness with margin.",
+  "detections": [
+    {
+      "file": "contact_sheet_middle.png",
+      "x": 1425,
+      "y": 74,
+      "r": 27
+    },
+    {
+      "file": "temp-06032025160801_middle.png",
+      "x": 393,
+      "y": 471,
+      "r": 137
+    },
+    {
+      "file": "temp-06032025162337_middle.png",
+      "x": 395,
+      "y": 472,
+      "r": 137
+    },
+    {
+      "file": "temp-06032025163350_middle.png",
+      "x": 399,
+      "y": 553,
+      "r": 94
+    },
+    {
+      "file": "temp-06032025165104_middle.png",
+      "x": 879,
+      "y": 479,
+      "r": 135
+    },
+    {
+      "file": "temp-06032025165426_middle.png",
+      "x": 875,
+      "y": 639,
+      "r": 96
+    },
+    {
+      "file": "temp-06032025165904_middle.png",
+      "x": 878,
+      "y": 483,
+      "r": 137
+    },
+    {
+      "file": "temp-06032025170743_middle.png",
+      "x": 881,
+      "y": 483,
+      "r": 134
+    },
+    {
+      "file": "temp-06032025171139_middle.png",
+      "x": 881,
+      "y": 484,
+      "r": 138
+    },
+    {
+      "file": "temp-06032025172049_middle.png",
+      "x": 1210,
+      "y": 481,
+      "r": 143
+    },
+    {
+      "file": "temp-06032025172342_middle.png",
+      "x": 1214,
+      "y": 479,
+      "r": 143
+    },
+    {
+      "file": "temp-06032025172637_middle.png",
+      "x": 1216,
+      "y": 481,
+      "r": 143
+    },
+    {
+      "file": "temp-06032025173013_middle.png",
+      "x": 1217,
+      "y": 477,
+      "r": 141
+    },
+    {
+      "file": "temp-06032025173302_middle.png",
+      "x": 1217,
+      "y": 476,
+      "r": 139
+    },
+    {
+      "file": "temp-06072025180008_middle.png",
+      "x": 752,
+      "y": 458,
+      "r": 139
+    },
+    {
+      "file": "temp-06072025180438_middle.png",
+      "x": 749,
+      "y": 472,
+      "r": 140
+    },
+    {
+      "file": "temp-06072025180908_middle.png",
+      "x": 638,
+      "y": 573,
+      "r": 97
+    },
+    {
+      "file": "temp-06072025181014_middle.png",
+      "x": 626,
+      "y": 473,
+      "r": 139
+    },
+    {
+      "file": "temp-06072025182009_middle.png",
+      "x": 772,
+      "y": 477,
+      "r": 141
+    },
+    {
+      "file": "temp-06072025183115_middle.png",
+      "x": 757,
+      "y": 479,
+      "r": 141
+    },
+    {
+      "file": "temp-06072025184132_middle.png",
+      "x": 1163,
+      "y": 467,
+      "r": 137
+    }
+  ]
+}

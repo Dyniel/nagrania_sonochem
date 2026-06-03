@@ -1,0 +1,569 @@
+{
+  "temp-06032025160801.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025160801_middle.png",
+    "video_file": "temp-06032025160801.mp4",
+    "mask_file": "results/manual_masks/temp-06032025160801_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025160801_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025160801_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 393,
+      "cy": 471,
+      "rx": 144,
+      "ry": 131,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 393,
+      "cy": 471,
+      "rx": 74,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.52
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025162337.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025162337_middle.png",
+    "video_file": "temp-06032025162337.mp4",
+    "mask_file": "results/manual_masks/temp-06032025162337_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025162337_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025162337_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 393,
+      "cy": 471,
+      "rx": 135,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 393,
+      "cy": 471,
+      "rx": 68,
+      "ry": 69,
+      "angle": 0,
+      "inner_ratio": 0.51
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025163350.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025163350_middle.png",
+    "video_file": "temp-06032025163350.mp4",
+    "mask_file": "results/manual_masks/temp-06032025163350_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025163350_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025163350_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 393,
+      "cy": 471,
+      "rx": 135,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 393,
+      "cy": 471,
+      "rx": 68,
+      "ry": 69,
+      "angle": 0,
+      "inner_ratio": 0.51
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025165104.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025165104_middle.png",
+    "video_file": "temp-06032025165104.mp4",
+    "mask_file": "results/manual_masks/temp-06032025165104_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025165104_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025165104_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 476,
+      "rx": 135,
+      "ry": 131,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 476,
+      "rx": 67,
+      "ry": 65,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025165426.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025165426_middle.png",
+    "video_file": "temp-06032025165426.mp4",
+    "mask_file": "results/manual_masks/temp-06032025165426_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025165426_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025165426_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 135,
+      "ry": 131,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 67,
+      "ry": 65,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025165904.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025165904_middle.png",
+    "video_file": "temp-06032025165904.mp4",
+    "mask_file": "results/manual_masks/temp-06032025165904_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025165904_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025165904_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 135,
+      "ry": 131,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 67,
+      "ry": 65,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025170743.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025170743_middle.png",
+    "video_file": "temp-06032025170743.mp4",
+    "mask_file": "results/manual_masks/temp-06032025170743_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025170743_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025170743_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 135,
+      "ry": 131,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 67,
+      "ry": 65,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025171139.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025171139_middle.png",
+    "video_file": "temp-06032025171139.mp4",
+    "mask_file": "results/manual_masks/temp-06032025171139_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025171139_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025171139_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 135,
+      "ry": 131,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 876,
+      "cy": 483,
+      "rx": 67,
+      "ry": 65,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025172049.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025172049_middle.png",
+    "video_file": "temp-06032025172049.mp4",
+    "mask_file": "results/manual_masks/temp-06032025172049_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025172049_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025172049_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 142,
+      "ry": 144,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 71,
+      "ry": 72,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025172342.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025172342_middle.png",
+    "video_file": "temp-06032025172342.mp4",
+    "mask_file": "results/manual_masks/temp-06032025172342_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025172342_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025172342_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 142,
+      "ry": 144,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 71,
+      "ry": 72,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025172637.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025172637_middle.png",
+    "video_file": "temp-06032025172637.mp4",
+    "mask_file": "results/manual_masks/temp-06032025172637_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025172637_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025172637_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 142,
+      "ry": 144,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 71,
+      "ry": 72,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025173013.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025173013_middle.png",
+    "video_file": "temp-06032025173013.mp4",
+    "mask_file": "results/manual_masks/temp-06032025173013_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025173013_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025173013_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 142,
+      "ry": 144,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 71,
+      "ry": 72,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06032025173302.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06032025173302_middle.png",
+    "video_file": "temp-06032025173302.mp4",
+    "mask_file": "results/manual_masks/temp-06032025173302_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06032025173302_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06032025173302_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 142,
+      "ry": 144,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 1213,
+      "cy": 483,
+      "rx": 71,
+      "ry": 72,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025180008.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025180008_middle.png",
+    "video_file": "temp-06072025180008.mp4",
+    "mask_file": "results/manual_masks/temp-06072025180008_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025180008_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025180008_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 754,
+      "cy": 459,
+      "rx": 136,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 754,
+      "cy": 459,
+      "rx": 68,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025180438.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025180438_middle.png",
+    "video_file": "temp-06072025180438.mp4",
+    "mask_file": "results/manual_masks/temp-06072025180438_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025180438_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025180438_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 754,
+      "cy": 471,
+      "rx": 133,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 754,
+      "cy": 471,
+      "rx": 66,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025180908.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025180908_middle.png",
+    "video_file": "temp-06072025180908.mp4",
+    "mask_file": "results/manual_masks/temp-06072025180908_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025180908_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025180908_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 628,
+      "cy": 471,
+      "rx": 133,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 628,
+      "cy": 471,
+      "rx": 66,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025181014.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025181014_middle.png",
+    "video_file": "temp-06072025181014.mp4",
+    "mask_file": "results/manual_masks/temp-06072025181014_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025181014_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025181014_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 628,
+      "cy": 471,
+      "rx": 133,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 628,
+      "cy": 471,
+      "rx": 66,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025182009.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025182009_middle.png",
+    "video_file": "temp-06072025182009.mp4",
+    "mask_file": "results/manual_masks/temp-06072025182009_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025182009_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025182009_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 778,
+      "cy": 471,
+      "rx": 133,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 778,
+      "cy": 471,
+      "rx": 66,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025183115.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025183115_middle.png",
+    "video_file": "temp-06072025183115.mp4",
+    "mask_file": "results/manual_masks/temp-06072025183115_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025183115_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025183115_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 758,
+      "cy": 476,
+      "rx": 133,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 758,
+      "cy": 476,
+      "rx": 66,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025184132.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025184132_middle.png",
+    "video_file": "temp-06072025184132.mp4",
+    "mask_file": "results/manual_masks/temp-06072025184132_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025184132_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025184132_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 1170,
+      "cy": 469,
+      "rx": 127,
+      "ry": 137,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 1170,
+      "cy": 469,
+      "rx": 63,
+      "ry": 68,
+      "angle": 0,
+      "inner_ratio": 0.5
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  },
+  "temp-06072025182009_0030_0113.mp4": {
+    "mode": "manual_fixed_ellipse_mask",
+    "preview_file": "temp-06072025182009_0030_0113_middle.png",
+    "video_file": "temp-06072025182009_0030_0113.mp4",
+    "mask_file": "results/manual_masks/temp-06072025182009_0030_0113_mask.png",
+    "inner_mask_file": "results/manual_masks/temp-06072025182009_0030_0113_inner_mask.png",
+    "overlay_file": "results/manual_masks/temp-06072025182009_0030_0113_overlay.png",
+    "ellipse_roi": {
+      "type": "ellipse",
+      "cx": 652,
+      "cy": 478,
+      "rx": 135,
+      "ry": 135,
+      "angle": 0
+    },
+    "inner_signal_mask": {
+      "type": "ellipse",
+      "cx": 652,
+      "cy": 478,
+      "rx": 70,
+      "ry": 70,
+      "angle": 0,
+      "inner_ratio": 0.52
+    },
+    "image_width": 1920,
+    "image_height": 1200
+  }
+}

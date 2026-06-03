@@ -1,0 +1,30 @@
+# Local Python/runtime files
+.venv/
+.venv_*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+*.code-workspace
+
+# Large local video/data inputs
+raw/
+mp4/*.mp4
+!mp4/.gitkeep
+mp4_clips/
+*.zip
+
+# Generated runtime output
+logs/
+tmp/
+results/plume_batch/
+results/dispersion_analysis/
+results/drop_event_analysis/
+results/step_onset_analysis/
+results/test_clip_final/
+results/one_case_*/
+
+# Keep curated preview assets and masks in git.
+!preview/
+!preview/compressed_mp4/
+!results/manual_masks/

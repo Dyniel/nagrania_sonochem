@@ -1,0 +1,512 @@
+{
+  "temp-06032025160801.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025160801_middle.png",
+    "video_file": "temp-06032025160801.mp4",
+    "center_x": 296,
+    "center_y": 173,
+    "outer_radius": 270,
+    "raw_detected_radius": 250,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 296,
+      "cy": 173,
+      "r": 270
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 26,
+      "y": 0,
+      "w": 540,
+      "h": 443
+    },
+    "detection": {
+      "score": 522803.0275878906,
+      "x": 72,
+      "y": 0,
+      "w": 467,
+      "h": 398,
+      "area": 147256,
+      "cx": 295.7462463378906,
+      "cy": 173.24319458007812,
+      "r": 250.36468505859375,
+      "thr": 252.0
+    }
+  },
+  "temp-06032025162337.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025162337_middle.png",
+    "video_file": "temp-06032025162337.mp4",
+    "center_x": 289,
+    "center_y": 455,
+    "outer_radius": 270,
+    "raw_detected_radius": 250,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 289,
+      "cy": 455,
+      "r": 270
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 19,
+      "y": 185,
+      "w": 540,
+      "h": 540
+    },
+    "detection": {
+      "score": 450587.97216796875,
+      "x": 42,
+      "y": 333,
+      "w": 496,
+      "h": 278,
+      "area": 75954,
+      "cx": 289.0,
+      "cy": 455.0,
+      "r": 249.7559814453125,
+      "thr": 120.0
+    }
+  },
+  "temp-06032025163350.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025163350_middle.png",
+    "video_file": "temp-06032025163350.mp4",
+    "center_x": 706,
+    "center_y": 103,
+    "outer_radius": 217,
+    "raw_detected_radius": 201,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 706,
+      "cy": 103,
+      "r": 217
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 489,
+      "y": 0,
+      "w": 434,
+      "h": 320
+    },
+    "detection": {
+      "score": 358087.7449951172,
+      "x": 526,
+      "y": 0,
+      "w": 353,
+      "h": 247,
+      "area": 56721,
+      "cx": 705.5,
+      "cy": 103.0,
+      "r": 200.91116333007812,
+      "thr": 179.0
+    }
+  },
+  "temp-06032025165104.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025165104_middle.png",
+    "video_file": "temp-06032025165104.mp4",
+    "center_x": 206,
+    "center_y": 866,
+    "outer_radius": 277,
+    "raw_detected_radius": 257,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 206,
+      "cy": 866,
+      "r": 277
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 0,
+      "y": 589,
+      "w": 483,
+      "h": 554
+    },
+    "detection": {
+      "score": 475501.86975097656,
+      "x": 0,
+      "y": 707,
+      "w": 424,
+      "h": 315,
+      "area": 90751,
+      "cx": 205.5,
+      "cy": 866.5,
+      "r": 256.5005798339844,
+      "thr": 204.0
+    }
+  },
+  "temp-06032025165904.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025165904_middle.png",
+    "video_file": "temp-06032025165904.mp4",
+    "center_x": 1599,
+    "center_y": 715,
+    "outer_radius": 190,
+    "raw_detected_radius": 176,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 1599,
+      "cy": 715,
+      "r": 190
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 1409,
+      "y": 525,
+      "w": 380,
+      "h": 380
+    },
+    "detection": {
+      "score": 324901.5581665039,
+      "x": 1426,
+      "y": 607,
+      "w": 348,
+      "h": 215,
+      "area": 61181,
+      "cx": 1599.395263671875,
+      "cy": 714.6895751953125,
+      "r": 175.81370544433594,
+      "thr": 252.0
+    }
+  },
+  "temp-06032025170743.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025170743_middle.png",
+    "video_file": "temp-06032025170743.mp4",
+    "center_x": 1791,
+    "center_y": 191,
+    "outer_radius": 89,
+    "raw_detected_radius": 83,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 1791,
+      "cy": 191,
+      "r": 89
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 1702,
+      "y": 102,
+      "w": 178,
+      "h": 178
+    },
+    "detection": {
+      "score": 142076.91409301758,
+      "x": 1710,
+      "y": 112,
+      "w": 157,
+      "h": 151,
+      "area": 17872,
+      "cx": 1790.9881591796875,
+      "cy": 191.24269104003906,
+      "r": 82.80327606201172,
+      "thr": 120.0
+    }
+  },
+  "temp-06032025172049.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025172049_middle.png",
+    "video_file": "temp-06032025172049.mp4",
+    "center_x": 1765,
+    "center_y": 728,
+    "outer_radius": 158,
+    "raw_detected_radius": 147,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 1765,
+      "cy": 728,
+      "r": 158
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 1607,
+      "y": 570,
+      "w": 313,
+      "h": 316
+    },
+    "detection": {
+      "score": 260856.3471069336,
+      "x": 1708,
+      "y": 582,
+      "w": 174,
+      "h": 290,
+      "area": 41099,
+      "cx": 1764.6595458984375,
+      "cy": 727.9568481445312,
+      "r": 146.50489807128906,
+      "thr": 252.0
+    }
+  },
+  "temp-06032025172342.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06032025172342_middle.png",
+    "video_file": "temp-06032025172342.mp4",
+    "center_x": 1771,
+    "center_y": 729,
+    "outer_radius": 144,
+    "raw_detected_radius": 134,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 1771,
+      "cy": 729,
+      "r": 144
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 1627,
+      "y": 585,
+      "w": 288,
+      "h": 288
+    },
+    "detection": {
+      "score": 235180.99755859375,
+      "x": 1713,
+      "y": 595,
+      "w": 151,
+      "h": 265,
+      "area": 33496,
+      "cx": 1771.2259521484375,
+      "cy": 728.7017211914062,
+      "r": 134.4566650390625,
+      "thr": 252.0
+    }
+  },
+  "temp-06072025180008.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025180008_middle.png",
+    "video_file": "temp-06072025180008.mp4",
+    "center_x": 180,
+    "center_y": 1079,
+    "outer_radius": 233,
+    "raw_detected_radius": 216,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 180,
+      "cy": 1079,
+      "r": 233
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 0,
+      "y": 846,
+      "w": 413,
+      "h": 354
+    },
+    "detection": {
+      "score": 390316.7863769531,
+      "x": 0,
+      "y": 959,
+      "w": 361,
+      "h": 241,
+      "area": 65817,
+      "cx": 180.0,
+      "cy": 1079.0,
+      "r": 216.33319091796875,
+      "thr": 91.0
+    }
+  },
+  "temp-06072025180438.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025180438_middle.png",
+    "video_file": "temp-06072025180438.mp4",
+    "center_x": 162,
+    "center_y": 1084,
+    "outer_radius": 214,
+    "raw_detected_radius": 199,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 162,
+      "cy": 1084,
+      "r": 214
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 0,
+      "y": 870,
+      "w": 376,
+      "h": 330
+    },
+    "detection": {
+      "score": 358584.14337158203,
+      "x": 0,
+      "y": 969,
+      "w": 326,
+      "h": 231,
+      "area": 59970,
+      "cx": 162.5,
+      "cy": 1084.0,
+      "r": 199.0760955810547,
+      "thr": 110.0
+    }
+  },
+  "temp-06072025180908.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025180908_middle.png",
+    "video_file": "temp-06072025180908.mp4",
+    "center_x": 630,
+    "center_y": 502,
+    "outer_radius": 183,
+    "raw_detected_radius": 170,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 630,
+      "cy": 502,
+      "r": 183
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 447,
+      "y": 319,
+      "w": 366,
+      "h": 366
+    },
+    "detection": {
+      "score": 324594.126953125,
+      "x": 488,
+      "y": 333,
+      "w": 277,
+      "h": 339,
+      "area": 70339,
+      "cx": 630.4151000976562,
+      "cy": 502.4112854003906,
+      "r": 169.50341796875,
+      "thr": 112.0
+    }
+  },
+  "temp-06072025181014.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025181014_middle.png",
+    "video_file": "temp-06072025181014.mp4",
+    "center_x": 626,
+    "center_y": 488,
+    "outer_radius": 167,
+    "raw_detected_radius": 155,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 626,
+      "cy": 488,
+      "r": 167
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 459,
+      "y": 321,
+      "w": 334,
+      "h": 334
+    },
+    "detection": {
+      "score": 296863.1104736328,
+      "x": 489,
+      "y": 334,
+      "w": 277,
+      "h": 307,
+      "area": 65078,
+      "cx": 625.6927490234375,
+      "cy": 488.1090393066406,
+      "r": 154.52340698242188,
+      "thr": 88.0
+    }
+  },
+  "temp-06072025182009.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025182009_middle.png",
+    "video_file": "temp-06072025182009.mp4",
+    "center_x": 770,
+    "center_y": 476,
+    "outer_radius": 153,
+    "raw_detected_radius": 142,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 770,
+      "cy": 476,
+      "r": 153
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 617,
+      "y": 323,
+      "w": 306,
+      "h": 306
+    },
+    "detection": {
+      "score": 267653.2504272461,
+      "x": 638,
+      "y": 335,
+      "w": 274,
+      "h": 279,
+      "area": 54220,
+      "cx": 770.0150756835938,
+      "cy": 476.0062561035156,
+      "r": 142.28883361816406,
+      "thr": 120.0
+    }
+  },
+  "temp-06072025183115.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025183115_middle.png",
+    "video_file": "temp-06072025183115.mp4",
+    "center_x": 758,
+    "center_y": 471,
+    "outer_radius": 145,
+    "raw_detected_radius": 135,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 758,
+      "cy": 471,
+      "r": 145
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 613,
+      "y": 326,
+      "w": 290,
+      "h": 290
+    },
+    "detection": {
+      "score": 228711.01068115234,
+      "x": 625,
+      "y": 339,
+      "w": 262,
+      "h": 226,
+      "area": 25786,
+      "cx": 757.6714477539062,
+      "cy": 471.29449462890625,
+      "r": 135.28334045410156,
+      "thr": 120.0
+    }
+  },
+  "temp-06072025184132.mp4": {
+    "mode": "outer_tube_fixed_per_video",
+    "preview_file": "temp-06072025184132_middle.png",
+    "video_file": "temp-06072025184132.mp4",
+    "center_x": 1130,
+    "center_y": 470,
+    "outer_radius": 180,
+    "raw_detected_radius": 167,
+    "circle_roi": {
+      "type": "circle",
+      "cx": 1130,
+      "cy": 470,
+      "r": 180
+    },
+    "rect_roi": {
+      "type": "rect",
+      "x": 950,
+      "y": 290,
+      "w": 360,
+      "h": 360
+    },
+    "detection": {
+      "score": 302945.1936035156,
+      "x": 970,
+      "y": 332,
+      "w": 328,
+      "h": 278,
+      "area": 51978,
+      "cx": 1130.15380859375,
+      "cy": 470.4134216308594,
+      "r": 167.31146240234375,
+      "thr": 118.0
+    }
+  }
+}
